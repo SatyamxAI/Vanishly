@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Vanishly</string>
+    <string name="app_tagline">Clean. Save. Keep.</string>
+    <string name="app_subtitle">WhatsApp Media Cleaner &amp; Status Saver</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_cleaner">Cleaner</string>
+    <string name="nav_status">Status</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_vault_name">Saved Status Updates</string>
+    <string name="notif_channel_vault_desc">Notifies you when Auto Catch saves new statuses.</string>
+    <string name="notif_vault_expiring_title">Saved statuses reminder</string>
+    <string name="notif_vault_expiring_body">%1$d saved status(es) are ready to view in Vanishly.</string>
+    <string name="notif_vault_expired_title">Status cleanup complete</string>
+    <string name="notif_vault_expired_body">Removed %1$d status copy(ies) (%2$s freed).</string>
+
+    <!-- Storage access -->
+    <string name="folder_access_title">Connect WhatsApp Folder</string>
+    <string name="folder_access_desc">Android scoped storage protects WhatsApp files. Grant access to Android/media/com.whatsapp/WhatsApp (or WhatsApp Business) to scan media and statuses locally.</string>
+    <string name="action_grant_whatsapp">Select WhatsApp Folder</string>
+    <string name="action_grant_business">Select Business Folder</string>
+    <string name="action_grant_custom">Select Custom Folder</string>
+
+    <!-- Actions -->
+    <string name="action_quick_clean">Quick Clean</string>
+    <string name="action_status_saver">Save Statuses</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_share">Share</string>
+    <string name="action_close">Close</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_clear_selection">Clear</string>
+    <string name="action_extend">Extend</string>
+    <string name="action_save_to_gallery">Save to Gallery</string>
+</resources>
