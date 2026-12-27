@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.jpg" alt="Vanishly — Clean. Save. Keep." width="100%" />
+<img src="docs/banner.jpg.png" alt="Vanishly — Clean. Save. Keep." width="100%" />
 
 <br />
 
