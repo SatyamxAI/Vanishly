@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left sweeping near-black V stroke for light theme visibility -->
+    <path
+        android:fillColor="#0E1714"
+        android:pathData="M18,35 C27,35 32,38 37,46 L52,72 L46,79 L27,48 C23,42 20,37 18,35 Z" />
+    <!-- Right sweeping emerald V stroke -->
+    <path
+        android:fillColor="#118A5C"
+        android:pathData="M48,61 C56,43 68,28 87,25 C77,34 69,46 61,62 L52,72 L48,61 Z" />
+    <!-- Broom handle -->
+    <path
+        android:fillColor="#118A5C"
+        android:pathData="M71,52 C72,50 75,51 74,53 L71,64 L66,63 Z" />
+    <!-- Broom collar -->
+    <path
+        android:fillColor="#28A977"
+        android:pathData="M62,62 L75,65 L74,69 L61,66 Z" />
+    <!-- Broom bristles -->
+    <path
+        android:fillColor="#118A5C"
+        android:pathData="M60,67 L74,70 L73,83 C66,85 57,82 50,77 C54,74 58,71 60,67 Z" />
+    <!-- Four-point emerald sparkle -->
+    <path
+        android:fillColor="#118A5C"
+        android:pathData="M82,40 C82,45 84.5,47.5 89.5,47.5 C84.5,47.5 82,50 82,55 C82,50 79.5,47.5 74.5,47.5 C79.5,47.5 82,45 82,40 Z" />
+</vector>

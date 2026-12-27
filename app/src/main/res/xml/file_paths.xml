@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path
+        name="vault_media"
+        path="vault/" />
+    <files-path
+        name="organized_docs"
+        path="organized_docs/" />
+    <cache-path
+        name="temp_share"
+        path="share/" />
+</paths>
